@@ -1,0 +1,13 @@
+import nltk
+nltk.download('punkt')
+text = """natural Language processing is funb.
+it helps computers understand human language.
+NLP has applicatioins in chatbots, translation, and sentiment analysis."""
+
+word_tokens = nltk.word_tokenize(text)
+print("word Tokens:", word_tokens)
+
+sentence_tokens = nltk.sent_tokenize(text)
+print("\nSentence Tokens:", sentence_tokens)
+paragraph_tokens = text.split("\n")
+print("\nParagraph Tokens:",paragraph_tokens)
